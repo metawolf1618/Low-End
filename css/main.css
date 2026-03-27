@@ -1,0 +1,77 @@
+/* Universal/Page Styling */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: lightskyblue;
+}
+
+/* Body Styling */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+  display: block;
+}
+
+#wrapper {
+  width: 80%;
+  margin: auto;
+}
+
+/* General styles  */
+/* To my fellow developers, this is the main CSS file for our project. It contains styles for various HTML elements such as headings, links, paragraphs, and lists. Feel free to modify and enhance these styles as needed to fit the design and functionality of our website. Happy coding!  */
+
+h1 {
+  font-weight: 900;
+  color: antiquewhite;
+  font-size: 2rem;
+  background-color: midnightblue;
+  width: 50%;
+  padding: 1.25rem;
+  border: 5px solid black;
+  margin-top: 0rem;
+  margin-bottom: 0rem;
+  margin-left: 3.75rem;
+  margin-right: 0rem;
+  box-shadow: 5px 5px 5px blue;
+  text-shadow: 5px 5px 5px ghostwhite;
+  text-align: center;
+  color: aliceblue;
+  padding: 2%;
+  border: 2px solid black;
+  border-radius: 1rem;
+  margin: auto;
+}
+
+h2 {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.75rem;
+  color: midnightblue;
+  background-color: mediumblue;
+  text-align: center;
+  text-decoration: mediumturquoise;
+}
+
+a {
+  font-weight: 700;
+  text-decoration: none;
+  color: darkslategray;
+  text-align: center;
+}
+
+a:hover {
+  color: bisque;
+}
+
+p {
+  line-height: 1.25;
+  text-align: center;
+}
+
+ul {
+  list-style: url();
+  color: darkblue;
+}
